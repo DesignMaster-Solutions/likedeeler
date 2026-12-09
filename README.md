@@ -2,7 +2,7 @@
 
 FLUX: In Production · Track: TV Series with RTL · Design Master Solutions (solo)
 
-**Logline.** Hamburg, 1401. The Hanseatic League owns the ships, the coin and the law. Klaus Störtebeker owns nothing, shares everything with seventy men who call themselves the Likedeeler, the equal sharers, and on the morning they cut off his head he makes one last deal: every man he walks past afterwards goes free.
+**Logline.** Hamburg, 1401. The Hanseatic League owns the ships, the coin and the law. Klaus Störtebeker owns nothing, shares everything with seventy-three men who call themselves the Likedeeler, the equal sharers, and on the morning they cut off his head he makes one last deal: every man he walks past afterwards goes free.
 
 **Format of the entry.** A cold open of about 90 seconds that ends on the series title. It starts at the end (the execution), jumps back to the raid that made him a legend, and returns to the scaffold for the walk. The series it opens: 8 x 45 min on RTL+, with a vertical-drama cut of the raids for the RTL app.
 
