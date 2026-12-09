@@ -56,6 +56,12 @@ The cold open stops before we learn how many he saved: that is the question epis
 - **Everything else:** voice, music and the edit outside FLUX (DaVinci Resolve / ffmpeg); no other image or video generator.
 - Every prompt and seed goes into `prompts.md` so another team can repeat the workflow.
 
-## Status (9 December 2026)
+## Status (9 December 2026, evening)
 
-Accepted into the programme on 9 December, after the 2 December credits checkpoint, so no FLUX credits yet. Story, characters, shot list and prompts are ready; key frames start as soon as the starter credit code arrives.
+Accepted on 9 December, after the 2 December credits checkpoint, so the starter API credits have not arrived yet. Work did not wait for them: the first frames are generated with the open-weight **FLUX.2 [klein] 4B** (Apache 2.0) running locally on an Apple M5 Max through mflux, 4 steps, about 14 s per image, zero cost.
+
+- 5 character sheets (`frames/sheet-*.png`) and 3 location plates (`frames/plate-*.png`): ![sheets and plates](frames/contact-sheets.jpg)
+- First 5 key frames made with FLUX.2 multi-reference (character sheet + location plate as inputs), shots 3, 4, 10, 11 and 14: ![key frames](frames/contact-keyframes.jpg)
+- Every prompt, seed and reference is in [`prompts.md`](prompts.md); `python3 gen.py` regenerates all of it from [`frames.json`](frames.json).
+
+Known gaps, next: shot 3 chains are not attached to the wrists; shot 11 needs visibly equal piles; the headsman sheet reads too small for "enormous". Motion (image-to-video) moves to the FLUX API once the credit code arrives.
