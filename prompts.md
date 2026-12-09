@@ -51,8 +51,8 @@ Model: FLUX.2 [klein] 4B (black-forest-labs/FLUX.2-klein-4B, Apache 2.0), 4 step
 
 ## shot03-kneel
 
-- seed 3003, 1344x768, references: sheet-stortebeker, plate-grasbrook
-- prompt: Medium shot: the red-bearded pirate captain from the first reference image, same face, beard rings, scar and green fur-collared coat, kneels on the wooden scaffold from the second reference image at dawn, his wrists locked together in heavy iron manacles joined by a short iron chain resting on his knees, looking up and smiling defiantly, crowd blurred behind him, cold blue light, breath vapour
+- seed 3203, 1344x768, references: sheet-stortebeker, plate-grasbrook
+- prompt: Medium shot: the red-bearded pirate captain from the first reference image, same face, beard rings, scar and green fur-collared coat, kneels on the wooden scaffold from the second reference image at dawn, his wrists locked together in heavy iron manacles joined by a short iron chain resting on his knees, looking up and smiling defiantly, crowd blurred behind him, cold blue light, breath vapour Open sky above him, no wooden frame, no gallows, nothing hanging above; the chain lies slack across his thighs, both hands visible on his knees.
 
 ## shot04-simon
 
@@ -61,13 +61,13 @@ Model: FLUX.2 [klein] 4B (black-forest-labs/FLUX.2-klein-4B, Apache 2.0), 4 step
 
 ## shot05-line
 
-- seed 3005, 1344x768, references: sheet-alheyd, plate-grasbrook
-- prompt: Wide shot on the muddy shore from the second reference image at dawn: a very long line of ragged medieval sailors kneeling side by side in chains, receding into the mist; in the foreground at the end of the line kneels the short-haired young woman from the first reference image, same face, grey oilskin cloak and ledger tied to her wrist, cold blue light
+- seed 3205, 1344x768, references: sheet-alheyd, plate-grasbrook
+- prompt: Wide shot on the muddy shore from the second reference image at dawn: a very long line of ragged medieval sailors kneeling side by side in chains, receding into the mist; in the foreground at the end of the line kneels the short-haired young woman from the first reference image, same face, grey oilskin cloak and ledger tied to her wrist, cold blue light Only one woman in the entire image, kneeling alone at the near end; every other kneeling figure is a bearded man in a ragged tunic.
 
 ## shot06-deal
 
-- seed 3006, 1344x768, references: sheet-stortebeker, plate-grasbrook
-- prompt: Tight close-up: the red-bearded pirate captain from the first reference image, same face, beard rings and scar through the left eyebrow, speaking calmly with intense eyes, breath vapour in the cold blue dawn air, the blurred scaffold and crowd of the second reference image behind him
+- seed 3306, 1344x768, references: sheet-stortebeker, plate-grasbrook
+- prompt: Tight close-up: the red-bearded pirate captain from the first reference image, same face, beard rings and scar through the left eyebrow, speaking calmly with intense eyes, breath vapour in the cold blue dawn air, the blurred scaffold and crowd of the second reference image behind him Bare head, no hat, no cap, no hood, wind-blown copper-red hair matching his beard.
 
 ## shot07-laugh
 
@@ -86,8 +86,8 @@ Model: FLUX.2 [klein] 4B (black-forest-labs/FLUX.2-klein-4B, Apache 2.0), 4 step
 
 ## shot11-shares
 
-- seed 3011, 1344x768, references: sheet-stortebeker, plate-belowdeck
-- prompt: Close-up from above: the red-bearded captain from the first reference image, same face, beard rings and green fur-collared coat, at a barrel head in the lantern-lit hold of the second reference image, with six small piles of silver coins in a neat row, every pile exactly the same height, his big hands pushing one identical pile toward the camera, warm light
+- seed 3211, 1344x768, references: sheet-stortebeker, plate-belowdeck
+- prompt: Close-up from above: the red-bearded captain from the first reference image, same face, beard rings and green fur-collared coat, at a barrel head in the lantern-lit hold of the second reference image, with six small piles of silver coins in a neat row, every pile exactly the same height, his big hands pushing one identical pile toward the camera, warm light Exactly six short stacks of coins, each stack exactly five coins tall, all six stacks identical in height and evenly spaced in a straight line, sharp focus on the stacks.
 
 ## shot12-sword
 

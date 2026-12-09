@@ -63,9 +63,9 @@ The cold open stops before we learn how many he saved: that is the question epis
 
 Accepted on 9 December, after the 2 December credits checkpoint, so the starter API credits have not arrived yet. Work did not wait for them: every frame is generated with the open-weight **FLUX.2 [klein] 4B** (Apache 2.0) running locally on an Apple M5 Max through mflux, 4 steps, about 14 s per image, zero cost.
 
-- **Animatic of the whole cold open (90 s, all 15 picture shots):** https://youtu.be/JQjwBMl05ls — slow push-ins over the FLUX stills with the dialogue as captions, cut in ffmpeg by [`animatic.py`](animatic.py). No sound yet.
+- **Animatic of the whole cold open (90 s, all 15 picture shots):** https://youtu.be/Vxb5vdiuvDo (v2, 9 Dec night: shots 3, 5, 6 and 11 re-rolled) — slow push-ins over the FLUX stills with the dialogue as captions, cut in ffmpeg by [`animatic.py`](animatic.py). No sound yet.
 - 5 character sheets and 3 location plates: ![sheets and plates](frames/contact-sheets.jpg)
 - 13 key frames made with FLUX.2 multi-reference (character sheet + location plate as inputs) plus the two plates used as shots 2 and 8: ![key frames](frames/contact-keyframes.jpg)
 - Every prompt, seed and reference is in [`prompts.md`](prompts.md); `python3 gen.py` regenerates all of it from [`frames.json`](frames.json).
 
-Known gaps, next: shot 3 chains hang from a frame instead of locking his wrists; shot 11 piles are still not visibly equal; shot 5 repeats Alheyd twice; shot 6 adds a cap the character sheet does not have. Next: re-roll those four, add voice and score, then image-to-video per shot with FLUX video once the credit code arrives.
+Fixed in v2 by re-rolling with new seeds and one added constraint per prompt (both kept in frames.json): shot 3 chains now rest on his knees, no gallows frame; shot 5 has a single Alheyd; shot 6 drops the cap; shot 11 shows five stacks of equal height. Final-form text and key-frame picks are in [SUBMISSION.md](SUBMISSION.md). Next: add voice and score, then image-to-video per shot with FLUX video once the credit code arrives.

@@ -48,12 +48,12 @@
   },
   {
    "name": "shot03-kneel",
-   "seed": 3003,
+   "seed": 3203,
    "refs": [
     "sheet-stortebeker",
     "plate-grasbrook"
    ],
-   "prompt": "Medium shot: the red-bearded pirate captain from the first reference image, same face, beard rings, scar and green fur-collared coat, kneels on the wooden scaffold from the second reference image at dawn, his wrists locked together in heavy iron manacles joined by a short iron chain resting on his knees, looking up and smiling defiantly, crowd blurred behind him, cold blue light, breath vapour"
+   "prompt": "Medium shot: the red-bearded pirate captain from the first reference image, same face, beard rings, scar and green fur-collared coat, kneels on the wooden scaffold from the second reference image at dawn, his wrists locked together in heavy iron manacles joined by a short iron chain resting on his knees, looking up and smiling defiantly, crowd blurred behind him, cold blue light, breath vapour Open sky above him, no wooden frame, no gallows, nothing hanging above; the chain lies slack across his thighs, both hands visible on his knees."
   },
   {
    "name": "shot04-simon",
@@ -66,8 +66,8 @@
   },
   {
    "name": "shot05-line",
-   "seed": 3005,
-   "prompt": "Wide shot on the muddy shore from the second reference image at dawn: a very long line of ragged medieval sailors kneeling side by side in chains, receding into the mist; in the foreground at the end of the line kneels the short-haired young woman from the first reference image, same face, grey oilskin cloak and ledger tied to her wrist, cold blue light",
+   "seed": 3205,
+   "prompt": "Wide shot on the muddy shore from the second reference image at dawn: a very long line of ragged medieval sailors kneeling side by side in chains, receding into the mist; in the foreground at the end of the line kneels the short-haired young woman from the first reference image, same face, grey oilskin cloak and ledger tied to her wrist, cold blue light Only one woman in the entire image, kneeling alone at the near end; every other kneeling figure is a bearded man in a ragged tunic.",
    "refs": [
     "sheet-alheyd",
     "plate-grasbrook"
@@ -75,8 +75,8 @@
   },
   {
    "name": "shot06-deal",
-   "seed": 3006,
-   "prompt": "Tight close-up: the red-bearded pirate captain from the first reference image, same face, beard rings and scar through the left eyebrow, speaking calmly with intense eyes, breath vapour in the cold blue dawn air, the blurred scaffold and crowd of the second reference image behind him",
+   "seed": 3306,
+   "prompt": "Tight close-up: the red-bearded pirate captain from the first reference image, same face, beard rings and scar through the left eyebrow, speaking calmly with intense eyes, breath vapour in the cold blue dawn air, the blurred scaffold and crowd of the second reference image behind him Bare head, no hat, no cap, no hood, wind-blown copper-red hair matching his beard.",
    "refs": [
     "sheet-stortebeker",
     "plate-grasbrook"
@@ -111,12 +111,12 @@
   },
   {
    "name": "shot11-shares",
-   "seed": 3011,
+   "seed": 3211,
    "refs": [
     "sheet-stortebeker",
     "plate-belowdeck"
    ],
-   "prompt": "Close-up from above: the red-bearded captain from the first reference image, same face, beard rings and green fur-collared coat, at a barrel head in the lantern-lit hold of the second reference image, with six small piles of silver coins in a neat row, every pile exactly the same height, his big hands pushing one identical pile toward the camera, warm light"
+   "prompt": "Close-up from above: the red-bearded captain from the first reference image, same face, beard rings and green fur-collared coat, at a barrel head in the lantern-lit hold of the second reference image, with six small piles of silver coins in a neat row, every pile exactly the same height, his big hands pushing one identical pile toward the camera, warm light Exactly six short stacks of coins, each stack exactly five coins tall, all six stacks identical in height and evenly spaced in a straight line, sharp focus on the stacks."
   },
   {
    "name": "shot12-sword",
