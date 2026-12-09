@@ -1,0 +1,61 @@
+# LIKEDEELER — storyboard (work in progress)
+
+FLUX: In Production · Track: TV Series with RTL · Design Master Solutions (solo)
+
+**Logline.** Hamburg, 1401. The Hanseatic League owns the ships, the coin and the law. Klaus Störtebeker owns nothing, shares everything with seventy men who call themselves the Likedeeler, the equal sharers, and on the morning they cut off his head he makes one last deal: every man he walks past afterwards goes free.
+
+**Format of the entry.** A cold open of about 90 seconds that ends on the series title. It starts at the end (the execution), jumps back to the raid that made him a legend, and returns to the scaffold for the walk. The series it opens: 8 x 45 min on RTL+, with a vertical-drama cut of the raids for the RTL app.
+
+**Tone.** Blockbuster swashbuckler, not a history lesson: fog, cannon smoke, salt water on steel, a hero the crowd loves and the merchants fear. Family-safe violence: the beheading is never shown, only the sword rising, the crowd, and the shadow on the boards.
+
+## Characters (invented for the series; no real likeness)
+
+| Character | Look (locked for every shot) | Role |
+|---|---|---|
+| Klaus Störtebeker | early 40s, broad, copper-red beard with two iron rings braided in, white scar through the left eyebrow, dark green wool coat with a torn fur collar, silver cup on a cord at his belt | the captain who splits every coin |
+| Gödeke Michels | 50s, thin, shaved head, black eye patch over the right eye, leather jerkin | his co-captain and conscience |
+| Alheyd | mid 20s, merchant's daughter turned quartermaster, black hair cut short with a knife, grey oilskin cloak, ledger tied to her wrist | the Likedeeler who keeps the count fair; the audience's way in |
+| Simon of Utrecht | 60s, Hamburg councillor, fur-trimmed scarlet robe, gold chain, thin white beard | the Hanseatic power that wants him dead |
+| The headsman | hooded, enormous, bare forearms, two-handed sword | |
+
+## Locations and light
+
+1. **Grasbrook, Hamburg, dawn, 1401** — wooden scaffold on the Elbe shore, cold blue light, breath vapour, crowd of hundreds, Hanseatic cogs at anchor behind.
+2. **North Sea, fog, one year earlier** — a Hanseatic cog with red-and-white pennants, the Likedeeler ship (black hull, patched sail with a painted silver cup) coming out of the fog.
+3. **Below deck of the cog** — lantern light, barrels of herring, a chest of silver.
+
+## Shot list (cold open, ~90 s)
+
+| # | Time | Shot | Action | Sound |
+|---|---|---|---|---|
+| 1 | 0:00 | Extreme close-up, a drop of water runs down a sword blade | Title card: "Hamburg, 1401" | wind, a crowd breathing |
+| 2 | 0:04 | Wide, high angle over Grasbrook at dawn | Scaffold, crowd, cogs in the river | a bell tolls |
+| 3 | 0:09 | Medium, Störtebeker kneels, chained, smiling | He looks up at Simon of Utrecht | "You came early, Councillor." |
+| 4 | 0:14 | Reverse, Simon on a balcony | Cold, satisfied | "I came for the end of you." |
+| 5 | 0:18 | Wide, seventy-three Likedeeler kneel in one long line | Alheyd last in line | crowd murmurs |
+| 6 | 0:23 | Close-up, Störtebeker | "A deal. When it's done, every man I walk past lives." | silence |
+| 7 | 0:29 | Simon, laughing | "Walk past them? Without a head?" | crowd laughs |
+| 8 | 0:33 | Smash cut: fog, the North Sea, one year earlier | The black ship with the silver-cup sail tears out of the fog | cannon, hard music hit |
+| 9 | 0:38 | Hand-held, boarding | Störtebeker swings onto the cog, Gödeke behind | steel, shouting |
+| 10 | 0:44 | Below deck, lantern light | Alheyd opens the silver chest, the crew stare | |
+| 11 | 0:49 | Close-up, Störtebeker divides the coins in equal piles, one for each man, one for himself, same size | "Equal shares. Always." | coins on wood |
+| 12 | 0:55 | Back to Grasbrook | The headsman raises the sword; frame holds on the crowd's faces | the bell, the swish, a gasp, black frame |
+| 13 | 1:00 | Low angle on the boards | A shadow stands up. Feet in boots take one step. Two. The kneeling men raise their heads | crowd screams |
+| 14 | 1:08 | Alheyd, last in line, counting under her breath | "Four. Five. Six…" | heartbeat |
+| 15 | 1:15 | Simon's face, the colour gone | | |
+| 16 | 1:20 | Title on black | LIKEDEELER | music crash |
+| 17 | 1:25 | Tag | "Everything shared. Nothing forgiven." | |
+
+The cold open stops before we learn how many he saved: that is the question episode 1 answers.
+
+## How it will be made with FLUX
+
+- **Character sheets:** FLUX 3 Image, one front/three-quarter/profile sheet per character from the locked descriptions above.
+- **Continuity:** every key frame is generated with FLUX.1 Kontext / FLUX.2 multi-reference, passing the character sheet and the location plate, so faces, costume and light hold from shot to shot.
+- **Motion:** FLUX 3 video with sound, image-to-video from each approved key frame (shots of 4 to 6 s).
+- **Everything else:** voice, music and the edit outside FLUX (DaVinci Resolve / ffmpeg); no other image or video generator.
+- Every prompt and seed goes into `prompts.md` so another team can repeat the workflow.
+
+## Status (9 December 2026)
+
+Accepted into the programme on 9 December, after the 2 December credits checkpoint, so no FLUX credits yet. Story, characters, shot list and prompts are ready; key frames start as soon as the starter credit code arrives.
