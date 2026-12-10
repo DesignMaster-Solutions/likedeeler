@@ -152,6 +152,18 @@
     "sheet-simon",
     "plate-grasbrook"
    ]
+  },
+  {
+   "prompt": "Vertical cinematic TV series poster key art, no text, no letters. Only two people on the scaffold. In front: the red-bearded pirate captain from the first reference image, same face, beard rings, scar and green fur-collared coat, empty hands, a broken iron chain hanging from one wrist, stands on the wooden scaffold of the third reference image at dawn looking straight at the viewer with a defiant half smile. Behind him and much taller: the hooded giant executioner from the second reference image, same black hood and leather apron, holding a long straight two-handed sword upright with both hands. Crowd and river below in mist. The top third of the image is empty dark dawn sky for a title. Cold blue light, warm rim light on the captain",
+   "refs": [
+    "sheet-stortebeker",
+    "sheet-headsman",
+    "plate-grasbrook"
+   ],
+   "w": 768,
+   "h": 1152,
+   "name": "poster-5013",
+   "seed": 5013
   }
  ]
 }

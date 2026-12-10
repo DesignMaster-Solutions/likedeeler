@@ -108,3 +108,8 @@ Model: FLUX.2 [klein] 4B (black-forest-labs/FLUX.2-klein-4B, Apache 2.0), 4 step
 
 - seed 3015, 1344x768, references: sheet-simon, plate-grasbrook
 - prompt: Close-up: the white-bearded councillor from the first reference image, same face and gold chain, his face drained of colour, mouth slightly open in disbelief, staring down at the scaffold, the dawn crowd of the second reference image blurred behind, cold blue light
+
+## poster-5013
+
+- seed 5013, 768x1152, references: sheet-stortebeker, sheet-headsman, plate-grasbrook
+- prompt: Vertical cinematic TV series poster key art, no text, no letters. Only two people on the scaffold. In front: the red-bearded pirate captain from the first reference image, same face, beard rings, scar and green fur-collared coat, empty hands, a broken iron chain hanging from one wrist, stands on the wooden scaffold of the third reference image at dawn looking straight at the viewer with a defiant half smile. Behind him and much taller: the hooded giant executioner from the second reference image, same black hood and leather apron, holding a long straight two-handed sword upright with both hands. Crowd and river below in mist. The top third of the image is empty dark dawn sky for a title. Cold blue light, warm rim light on the captain

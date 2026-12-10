@@ -18,7 +18,13 @@ The beheading is never shown: only the sword rising, the crowd, a shadow that st
 4. `frames/shot12-sword.png` — the sword rises, the crowd freezes
 5. `frames/shot14-count.png` — Alheyd counts under her breath
 
+## Poster
+
+`poster/likedeeler-poster.png` (1536x2304). Key art is FLUX.2 [klein] multi-reference (`frames/poster-5013.png`, captain sheet + headsman sheet + Grasbrook plate, prompt and seed in prompts.md); only the title lettering was set afterwards in Georgia with ImageMagick.
+
 ## Links
+
+- Poster: https://raw.githubusercontent.com/DesignMaster-Solutions/likedeeler/main/poster/likedeeler-poster.png
 
 - Film (animatic, 90 s): https://youtu.be/Vxb5vdiuvDo
 - Repo with every prompt and seed: https://github.com/DesignMaster-Solutions/likedeeler
