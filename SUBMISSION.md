@@ -26,7 +26,7 @@ The beheading is never shown: only the sword rising, the crowd, a shadow that st
 
 - Poster: https://raw.githubusercontent.com/DesignMaster-Solutions/likedeeler/main/poster/likedeeler-poster.png
 
-- Film (animatic, 90 s): https://youtu.be/Vxb5vdiuvDo
+- Film (v3 with sound, 92 s): https://youtu.be/K3cljIF6dTY (silent v2: https://youtu.be/Vxb5vdiuvDo)
 - Repo with every prompt and seed: https://github.com/DesignMaster-Solutions/likedeeler
 
 ## As submitted to the final form (10 Dec 2026)
@@ -50,3 +50,7 @@ mflux 0.24 (open-source MLX runner): runs the open-weight FLUX.2 [klein] 4B loca
 ffmpeg: the edit, slow push-in camera moves over the FLUX stills (zoompan), concatenation and encoding (animatic.py in the repo).
 ImageMagick: subtitle captions, the black title cards and the title lettering on the poster (Georgia font).
 No other image or video generator was used. No voice or music in this cut.
+
+## Edit of 10 Dec 2026
+
+Film link swapped to the v3 with sound; backup file replaced (likedeeler-v3.mp4, 9.1 MB, sha256 48f74c1f…); tools list now names ElevenLabs (dialogue), the sound-effect sources and the ffmpeg mix. The FAQ allows any tool for audio, music and voice as long as it is listed.
