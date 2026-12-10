@@ -28,3 +28,25 @@ The beheading is never shown: only the sword rising, the crowd, a shadow that st
 
 - Film (animatic, 90 s): https://youtu.be/Vxb5vdiuvDo
 - Repo with every prompt and seed: https://github.com/DesignMaster-Solutions/likedeeler
+
+## As submitted to the final form (10 Dec 2026)
+
+- Poster frame (16:9 still from the film, shot 3): `poster/poster-frame-16x9.png`
+- Where it lives: RTL+ · Dialogue: English · FLUX models: FLUX.2 [klein]
+
+### Story note (226 words)
+
+Hamburg, 1401. The Hanseatic League owns the ships, the coin and the law. Klaus Störtebeker owns nothing and shares everything with the seventy-three men who call themselves the Likedeeler, the equal sharers. On the morning the city cuts off his head, he offers one last deal: every man he walks past afterwards goes free.
+
+The cold open starts at the scaffold, jumps back a year to the raid that made him a legend, out of the fog onto a merchant cog and down to an equal-shares split below deck, then returns to the scaffold for the walk we never fully see. It stops before we learn how many he saved.
+
+Störtebeker is the hero the crowd loves and the merchants fear. Gödeke Michels, his one-eyed co-captain, is his conscience. Alheyd, a merchant's daughter turned quartermaster with a ledger tied to her wrist, keeps the count fair and is the audience's way in: she kneels last in the line. Simon of Utrecht, the councillor in scarlet, wants the legend dead more than the man.
+
+Where it goes next: eight 45-minute episodes on RTL+. Episode 1 answers how many he saved and who betrayed him; the season follows Alheyd as she turns the ledger into a rebellion against the League. The raids also cut into a vertical drama for the RTL app. Family-safe: the beheading is never shown.
+
+### Other tools in the pipeline
+
+mflux 0.24 (open-source MLX runner): runs the open-weight FLUX.2 [klein] 4B locally on an Apple M5 Max, 4 steps per image, for every still, including multi-reference key frames (character sheet + location plate as inputs). Every prompt, seed and reference is published, and python3 gen.py regenerates all of them: https://github.com/DesignMaster-Solutions/likedeeler
+ffmpeg: the edit, slow push-in camera moves over the FLUX stills (zoompan), concatenation and encoding (animatic.py in the repo).
+ImageMagick: subtitle captions, the black title cards and the title lettering on the poster (Georgia font).
+No other image or video generator was used. No voice or music in this cut.
