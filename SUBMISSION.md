@@ -4,9 +4,9 @@ Text and assets for the final form, kept here so they match what is in the repo.
 
 ## Project note (≈200 words)
 
-Likedeeler is the cold open of an eight-episode swashbuckler for RTL+: Hamburg, 1401, the morning the pirate Klaus Störtebeker is beheaded. He offers the city one last deal: every man he walks past afterwards goes free. The open starts at the scaffold, cuts back a year to the raid that made him a legend, an equal-shares split below deck, and returns for the walk we never fully see. It stops before we learn how many he saved; that question is what episode 1 answers.
+Klaus Störtebeker kneels in chains the morning Hamburg cuts off his head, and the seventy-three men who shared every coin with him are waiting on his last walk to go free. Likedeeler is the cold open of that morning, an eight-episode swashbuckler for RTL+. He offers one last deal: every man he walks past afterwards goes free. The open starts at the scaffold, cuts back a year to the raid that made him a legend, an equal-shares split below deck, and returns for the walk we never fully see. It stops before we learn how many he saved; that question is what episode 1 answers.
 
-Every picture in the film comes from FLUX. Five character sheets and three location plates were generated first and locked. Each key frame is then made with FLUX.2 multi-reference, passing the character sheet and the location plate as inputs, so the captain's beard rings, the scar and the green coat hold from the scaffold to the ship's hold. The open-weight FLUX.2 [klein] 4B ran locally, four steps per image, and every prompt, seed and reference is published so the workflow can be repeated with `python3 gen.py`.
+Every picture in the film comes from FLUX. Five character sheets and three location plates were generated first and locked. Each key frame is then made with FLUX.2 multi-reference, passing the character sheet and the location plate as inputs. The dark green coat and the fur collar hold on the locked sheet and in the four frames where he is the subject (kneel, the deal, boarding, the coin split). The scar through the left eyebrow is on the sheet and readable in the close-up. Iron rings braided into the beard are not in those pictures. The open-weight FLUX.2 [klein] 4B ran locally, four steps per image, and every prompt, seed and reference is published so the workflow can be repeated with `python3 gen.py`.
 
 The beheading is never shown: only the sword rising, the crowd, a shadow that stands up. Family-safe, built for prime time and for a vertical cut of the raids in the RTL app.
 
@@ -34,15 +34,15 @@ The beheading is never shown: only the sword rising, the crowd, a shadow that st
 - Poster frame (16:9 still from the film, shot 3): `poster/poster-frame-16x9.png`
 - Where it lives: RTL+ · Dialogue: English · FLUX models: FLUX.2 [klein]
 
-### Story note (226 words)
+### Story note (207 words)
 
-Hamburg, 1401. The Hanseatic League owns the ships, the coin and the law. Klaus Störtebeker owns nothing and shares everything with the seventy-three men who call themselves the Likedeeler, the equal sharers. On the morning the city cuts off his head, he offers one last deal: every man he walks past afterwards goes free.
+Klaus Störtebeker kneels in chains the morning Hamburg cuts off his head, and the seventy-three men who shared every coin with him are waiting on his last walk to go free. The Hanseatic League owns the ships and the law. He owns nothing. His deal: every man he walks past afterwards goes free.
 
-The cold open starts at the scaffold, jumps back a year to the raid that made him a legend, out of the fog onto a merchant cog and down to an equal-shares split below deck, then returns to the scaffold for the walk we never fully see. It stops before we learn how many he saved.
+The cold open starts on that scaffold, jumps back a year to the raid, down to an equal-shares split below deck, and returns for the walk we never fully see. It stops before we learn how many he saved.
 
-Störtebeker is the hero the crowd loves and the merchants fear. Gödeke Michels, his one-eyed co-captain, is his conscience. Alheyd, a merchant's daughter turned quartermaster with a ledger tied to her wrist, keeps the count fair and is the audience's way in: she kneels last in the line. Simon of Utrecht, the councillor in scarlet, wants the legend dead more than the man.
+Gödeke Michels, his one-eyed co-captain, is his conscience. Alheyd keeps the count fair and kneels last in the line. Simon of Utrecht, the councillor in scarlet, wants the legend dead more than the man. Eight 45-minute episodes on RTL+ follow; episode 1 answers how many he saved. The beheading is never shown.
 
-Where it goes next: eight 45-minute episodes on RTL+. Episode 1 answers how many he saved and who betrayed him; the season follows Alheyd as she turns the ledger into a rebellion against the League. The raids also cut into a vertical drama for the RTL app. Family-safe: the beheading is never shown.
+Continuity, counted on the locked sheet and the four frames where he is the subject (kneel, the deal, boarding, the coin split): the dark green coat and the fur collar are in all five pictures. The scar through the left eyebrow is on the sheet and readable in the close-up. Iron rings braided into the beard are not in any of those pictures.
 
 ### Other tools in the pipeline
 

@@ -2,7 +2,7 @@
 
 FLUX: In Production · Track: TV Series with RTL · Design Master Solutions (solo)
 
-**Logline.** Hamburg, 1401. The Hanseatic League owns the ships, the coin and the law. Klaus Störtebeker owns nothing, shares everything with seventy-three men who call themselves the Likedeeler, the equal sharers, and on the morning they cut off his head he makes one last deal: every man he walks past afterwards goes free.
+**Logline.** Klaus Störtebeker kneels in chains the morning Hamburg cuts off his head, and the seventy-three men who shared every coin with him are waiting on his last walk to go free. The Hanseatic League owns the ships and the law. He owns nothing, they call themselves the Likedeeler, and his deal is that every man he walks past afterwards goes free.
 
 **Format of the entry.** A cold open of about 90 seconds that ends on the series title. It starts at the end (the execution), jumps back to the raid that made him a legend, and returns to the scaffold for the walk. The series it opens: 8 x 45 min on RTL+, with a vertical-drama cut of the raids for the RTL app.
 
@@ -12,7 +12,7 @@ FLUX: In Production · Track: TV Series with RTL · Design Master Solutions (sol
 
 | Character | Look (locked for every shot) | Role |
 |---|---|---|
-| Klaus Störtebeker | early 40s, broad, copper-red beard with two iron rings braided in, white scar through the left eyebrow, dark green wool coat with a torn fur collar, silver cup on a cord at his belt | the captain who splits every coin |
+| Klaus Störtebeker | early 40s, broad, copper-red beard, small hoop earring, white scar through the left eyebrow, dark green wool coat with a torn fur collar, silver cup on a cord at his belt. The written brief once asked for two iron rings braided into the beard; the locked sheet and the four frames of him do not show them | the captain who splits every coin |
 | Gödeke Michels | 50s, thin, shaved head, black eye patch over the right eye, leather jerkin | his co-captain and conscience |
 | Alheyd | mid 20s, merchant's daughter turned quartermaster, black hair cut short with a knife, grey oilskin cloak, ledger tied to her wrist | the Likedeeler who keeps the count fair; the audience's way in |
 | Simon of Utrecht | 60s, Hamburg councillor, fur-trimmed scarlet robe, gold chain, thin white beard | the Hanseatic power that wants him dead |
@@ -51,7 +51,7 @@ The cold open stops before we learn how many he saved: that is the question epis
 ## How it will be made with FLUX
 
 - **Character sheets:** FLUX 3 Image, one front/three-quarter/profile sheet per character from the locked descriptions above.
-- **Continuity:** every key frame is generated with FLUX.1 Kontext / FLUX.2 multi-reference, passing the character sheet and the location plate, so faces, costume and light hold from shot to shot.
+- **Continuity:** every key frame is generated with FLUX.2 multi-reference, passing the character sheet and the location plate. Counted on 11 Dec 2026 by opening the files: the dark green coat and the fur collar are on the locked sheet and in shot03-kneel, shot06-deal, shot09-boarding and shot11-shares. The scar through the left eyebrow is on the sheet and readable in shot06-deal. Iron rings in the beard are in none of those five pictures.
 - **Motion:** FLUX 3 video with sound, image-to-video from each approved key frame (shots of 4 to 6 s).
 - **Everything else:** voice, music and the edit outside FLUX (DaVinci Resolve / ffmpeg); no other image or video generator.
 - Every prompt and seed goes into `prompts.md` so another team can repeat the workflow.
