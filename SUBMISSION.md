@@ -26,7 +26,8 @@ The beheading is never shown: only the sword rising, the crowd, a shadow that st
 
 - Poster: https://raw.githubusercontent.com/DesignMaster-Solutions/likedeeler/main/poster/likedeeler-poster.png
 
-- Film (v3 with sound, 92 s): https://youtu.be/K3cljIF6dTY (silent v2: https://youtu.be/Vxb5vdiuvDo)
+- Film (v4, every shot in FLUX 3.1 Video, 92 s): https://youtu.be/aonnVtqPDx4
+- Film (v3, push-ins over the stills, 92 s): https://youtu.be/K3cljIF6dTY (silent v2: https://youtu.be/Vxb5vdiuvDo)
 - Repo with every prompt and seed: https://github.com/DesignMaster-Solutions/likedeeler
 
 ## As submitted to the final form

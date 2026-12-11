@@ -52,9 +52,10 @@ def clip(i, png, secs, still):
        else f"{zoom},format=yuv420p", "-t", str(secs), "-c:v", "libx264", "-crf", "18", str(mp4))
     return mp4
 
-OUT.mkdir(exist_ok=True)
-clips = [clip(i, card(i, s, c), t, s) for i, (s, t, c) in enumerate(SHOTS, 1)]
-(OUT / "list.txt").write_text("".join(f"file '{c.name}'\n" for c in clips))
-final = OUT / "likedeeler-animatic.mp4"
-sh("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(OUT / "list.txt"), "-c", "copy", str(final))
-print(final, sum(t for _, t, _ in SHOTS), "s")
+if __name__ == "__main__":
+    OUT.mkdir(exist_ok=True)
+    clips = [clip(i, card(i, s, c), t, s) for i, (s, t, c) in enumerate(SHOTS, 1)]
+    (OUT / "list.txt").write_text("".join(f"file '{c.name}'\n" for c in clips))
+    final = OUT / "likedeeler-animatic.mp4"
+    sh("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(OUT / "list.txt"), "-c", "copy", str(final))
+    print(final, sum(t for _, t, _ in SHOTS), "s")

@@ -1,0 +1,92 @@
+{
+ "shot03-kneel": {
+  "id": "2cd02bfd-e5c9-41fe-8576-cd25efc4adb8",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "The red-bearded captain kneels in chains on the scaffold, lifts his head and smiles up toward the balcony; his breath steams in the cold, the chains shift on his knees. Slow push-in on his face. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot01-blade": {
+  "id": "b4c3f6fd-19f6-4bca-8be4-927a2c5b012a",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "Extreme close-up: a single drop of water slides down the steel sword blade and falls off the edge; breath vapour drifts past in cold blue dawn light. Very slow push-in. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "plate-grasbrook": {
+  "id": "60972eaf-9d2e-4491-9881-cc8abf4ca19f",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "High wide shot over the Grasbrook shore at dawn: the crowd shifts and murmurs around the wooden scaffold, mist drifts over the Elbe, the anchored cogs rock gently, pennants flutter. Slow aerial drift forward. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot04-simon": {
+  "id": "cebd263b-9857-4513-b4f1-92801b5d4442",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "The councillor in the scarlet fur-trimmed robe stands still on the balcony, looks down and gives a thin, cold, satisfied smile; the gold chain catches the light. Static camera, tiny push-in. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot05-line": {
+  "id": "a7968bc0-be9c-4b69-be1a-061a73941c8c",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "A long line of kneeling men in chains on the shore, heads bowed, the young woman with short black hair last in line stays kneeling the whole time and only raises her eyes; wind moves cloaks and hair. Slow lateral tracking shot along the line; nobody stands up. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot06-deal": {
+  "id": "d80d135e-3e4a-4c28-b057-69e9b192d713",
+  "cost": 42.0,
+  "seconds": 7,
+  "prompt": "Close-up of the red-bearded captain speaking calmly and confidently toward the balcony, a faint smile, eyes steady; breath vapour in the cold air. Very slow push-in. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot07-laugh": {
+  "id": "37a5e55f-b76c-4756-9201-b4d1703a6622",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "The councillor in scarlet throws his head back and laughs, then points down at the scaffold; behind him onlookers laugh too. Static camera. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "plate-northsea": {
+  "id": "36fc90d5-cd05-40f8-ad2b-89c95954088b",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "A black-hulled ship with a patched sail bearing a painted silver cup tears out of thick fog on the North Sea, bow cutting through grey waves, spray flying. Low camera skimming the water toward it. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot09-boarding": {
+  "id": "569b4cf8-3be7-478d-920d-7b17aeb6e95d",
+  "cost": 36.0,
+  "seconds": 6,
+  "prompt": "Hand-held boarding action: the red-bearded captain swings across onto the merchant cog on a rope and lands on deck with drawn sword, his crew pouring over the rail behind him, smoke and spray. Fast hand-held camera following him. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot10-chest": {
+  "id": "79b4d5bd-53ed-4169-9463-de73f7cb2117",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "Below deck in lantern light, the young woman with short black hair heaves open the lid of a chest; silver coins glint, the crew lean in and stare, the lantern sways. Slow push-in over her shoulder. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot11-shares": {
+  "id": "f5f75f1a-22ad-425b-b9c9-c30d877c3f24",
+  "cost": 36.0,
+  "seconds": 6,
+  "prompt": "Close-up on a table below deck: the captain's hands slide silver coins into equal stacks of the same height, one stack after another, lantern light flickering. Slow overhead drift. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot12-sword": {
+  "id": "66631fc7-b2d0-4487-aca6-5f9e35083e11",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "The hooded headsman slowly raises the two-handed sword high against the dawn sky; the crowd below freezes, faces tense. Low angle, locked-off camera; the foreground stays clear, nobody walks in front of the camera. Nothing is struck. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot13-shadow": {
+  "id": "ccb85112-4bcb-45d0-a944-5a802f246acc",
+  "cost": 48.0,
+  "seconds": 8,
+  "prompt": "Low angle on the wooden boards of the scaffold: a long shadow rises and stands up; boots take one slow step, then a second; in the background the kneeling men lift their heads. Slow dolly back. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot14-count": {
+  "id": "05d15d9d-6037-4d3a-af75-5d4642521aa0",
+  "cost": 42.0,
+  "seconds": 7,
+  "prompt": "Close-up of the young woman with short black hair kneeling last in line, her lips moving as she counts under her breath, eyes wide and wet, breath steaming. Static camera, very slow push-in. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ },
+ "shot15-simon-pale": {
+  "id": "adefd9dd-e31f-47ad-a4ad-8c4bfeea7b05",
+  "cost": 30.0,
+  "seconds": 5,
+  "prompt": "The councillor in scarlet stares down, the colour draining from his face, his smile gone, his hand tightening on the balcony rail. Very slow push-in. Cinematic live-action period drama, 1401, natural film grain, the camera and the people move slowly and deliberately, faces and costumes stay exactly as in the opening frame. Ambient sound only, no music, no speech."
+ }
+}
