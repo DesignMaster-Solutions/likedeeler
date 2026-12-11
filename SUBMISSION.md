@@ -29,7 +29,9 @@ The beheading is never shown: only the sword rising, the crowd, a shadow that st
 - Film (v3 with sound, 92 s): https://youtu.be/K3cljIF6dTY (silent v2: https://youtu.be/Vxb5vdiuvDo)
 - Repo with every prompt and seed: https://github.com/DesignMaster-Solutions/likedeeler
 
-## As submitted to the final form (10 Dec 2026)
+## As submitted to the final form
+
+Resaved 11 Dec 2026 at 07:59 (America/Sao_Paulo). The story note and the project description on the checkpoint are the text in this file. Confirmed after a reload: Last Edited 11 December 2026 at 07:59:26, story note 207 words, opening on Störtebeker in chains. The 10 Dec save had the older note that opened on "Hamburg, 1401".
 
 - Poster frame (16:9 still from the film, shot 3): `poster/poster-frame-16x9.png`
 - Where it lives: RTL+ · Dialogue: English · FLUX models: FLUX.2 [klein]
