@@ -57,3 +57,7 @@ No other image or video generator was used. No voice or music in this cut.
 ## Edit of 10 Dec 2026
 
 Film link swapped to the v3 with sound; backup file replaced (likedeeler-v3.mp4, 9.1 MB, sha256 48f74c1f…); tools list now names ElevenLabs (dialogue), the sound-effect sources and the ffmpeg mix. The FAQ allows any tool for audio, music and voice as long as it is listed.
+
+## Edit of 11 Dec 2026, 16:44 (America/Sao_Paulo)
+
+Film link swapped to the v4 (https://youtu.be/aonnVtqPDx4, every picture shot animated in FLUX 3.1 Video); backup file replaced by video/likedeeler-v4.mp4 (24,472,153 bytes). FLUX models used: FLUX 3 (video) added next to FLUX.2 [klein] (the list has no 3.1 entry; the tools note says so). Tools note now opens with FLUX 3.1 Video and says the audio FLUX generated with the clips is not used. Story note, poster frame, track, language and confirmation unchanged. Confirmed after reopening the form: Last Edited 11 December 2026 at 16:44:21.
